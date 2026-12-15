@@ -42,5 +42,7 @@ Here are some ideas to get you started:
 ![LLM](https://img.shields.io/badge/LLM-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6B46C1?style=for-the-badge&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Flask RESTful](https://img.shields.io/badge/Flask--RESTful-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 
