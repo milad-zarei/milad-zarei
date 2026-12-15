@@ -44,5 +44,7 @@ Here are some ideas to get you started:
 ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6B46C1?style=for-the-badge&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Flask RESTful](https://img.shields.io/badge/Flask--RESTful-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 
